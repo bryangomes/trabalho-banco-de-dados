@@ -1,21 +1,21 @@
 # Trabalho de Banco de Dados
 
-**Aluno(a):** _seu nome aqui_
-**Turma:** _sua turma aqui_
-**Disciplina:** _nome da disciplina_
+Aluno(a): Bryan Gomes
+Turma: 2ºDS
+Disciplina: BDII
 
 Repositório com as aplicações, os scripts de banco de dados (SQL Server) e os modelos conceitual e lógico dos três exercícios.
 
 ## Estrutura
 
 ```
-├── exercicio1-quiz/
+├── ex1/
 │   ├── index.php
 │   └── jogo_perguntas.sql
-├── exercicio2-cookies-sessions/
+├── ex2/
 │   ├── index.php
 │   └── monitoramento_site.sql
-├── exercicio3-loja/
+├── ex3-loja/
 │   ├── index.php
 │   └── loja_pedidos.sql
 └── modelos/
