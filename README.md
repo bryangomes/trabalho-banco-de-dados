@@ -1,7 +1,9 @@
 # Trabalho de Banco de Dados
 
 Aluno(a): Bryan Gomes
+
 Turma: 2ºDS
+
 Disciplina: BDII
 
 Repositório com as aplicações, os scripts de banco de dados (SQL Server) e os modelos conceitual e lógico dos três exercícios.
